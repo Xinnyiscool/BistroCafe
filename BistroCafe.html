@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cafeneaua BistroCafé
+     — Pagina Principală</title>
+
+  <!-- CSS EXTERN -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- CSS INTERN (intern CSS — cerință proiect) -->
+  <style>
+    /* Stilizare internă — specifică paginii principale */
+    .banner-bun-venit {
+      background-color: #F5ECD7;
+      border-left: 5px solid #C8960C;
+      padding: 20px 30px;
+      margin: 40px 0;
+      font-style: italic;
+      font-size: 1.05rem;
+      color: #2C1A0E;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .eticheta-nou {
+      background-color: #C8960C;
+      color: #2C1A0E;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 2px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+
+    .sectiune-program {
+      background-color: #ffffff;
+      border-radius: 4px;
+      padding: 50px;
+      box-shadow: 0 4px 20px rgba(44,26,14,0.08);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .titlu-program {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      color: #2C1A0E;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGARE -->
+  <nav>
+     <span>BistroCafé</span></a>
+     <ul>
+      <li><a href="BistroCafe.html" class="activ">Acasă</a></li>
+      <li><a href="meniu.html">Meniu</a></li>
+      <li><a href="contact.html">Contact & Despre Noi</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Bine ați venit la<br><em>Cafeneaua BistroCafé</em></h1>
+    <p>„Cafea proaspăt prăjită, deserturi fine și o atmosferă care te face să revii mereu la BistroCafé.” 
+</p>
+    <a href="meniu.html" class="btn-principal">Descoperă Meniul</a>
+  </section>
+
+  <!-- BANNER BUN VENIT (intern CSS aplicat) -->
+  <div style="padding: 0 60px;">
+    <div class="banner-bun-venit">
+     “Incredibil cum lumea începe să se schimbe prin ochii unei cești de cafea.” – Donna A. Favors
+
+    </div>
+  </div>
+
+  <!-- SECȚIUNEA: DE CE NOI -->
+  <section class="sectiune">
+    <h2 class="sectiune-titlu">De ce să ne alegi?</h2>
+    <div class="separator"></div>
+
+    <div class="valori-grid">
+      <div class="valoare-card">
+        <h4>Boabe Etice</h4>
+        <p>Sourcing responsabil direct de la fermierii din Ethiopia, Colombia și Guatemala.</p>
+      </div>
+      <div class="valoare-card">
+        
+        <h4>Baristi Experți</h4>
+        <p>Echipa noastră a participat la competiții naționale de espresso și latte art.</p>
+      </div>
+      <div class="valoare-card">
+        
+        <h4>Atmosferă Unică</h4>
+        <p>Un interior cald, cu cărți, muzică live vineri și lumânări la fiecare masă.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANNER CITAT -->
+  <div class="banner-citat">
+    <blockquote>
+      „Viața este prea scurtă pentru cafea proastă."
+    </blockquote>
+    <cite>— Filosofia BistroCafé</cite>
+  </div>
+
+  <!-- SECȚIUNEA: SPECIALITĂȚILE CASEI -->
+  <section class="sectiune">
+    <h2 class="sectiune-titlu">Specialitățile Casei</h2>
+    <div class="separator"></div>
+
+    <!-- LISTA NEORDONATĂ (ul) — cerință proiect -->
+    <p style="text-align:center; margin-bottom: 20px; color: #5C3317;">Cele mai iubite preparate de clienții noștri:</p>
+    <ul class="lista-cafea">
+      <li>
+        <strong>Espresso Ethiopian Single Origin</strong>
+        Note de flori de iasomie și citrice, aciditate plăcută.
+      </li>
+      <li>
+        <strong>Latte cu Lavandă</strong>
+        Espresso dublu, lapte spumat, sirop de lavandă artizanal.
+      </li>
+      <li>
+        <strong>Cappuccino Clasic</strong>
+        Proporție perfectă 1:1:1 — espresso, lapte, spumă mătăsoasă.
+      </li>
+      <li>
+        <strong>Cold Brew cu Portocale</strong>
+        Cafea la rece 18 ore, sirop de portocale, cuburi de gheață.
+      </li>
+      <li>
+        <strong>Flat White Australian</strong>
+        Ristretto dublu cu lapte de ovăz, textură catifelată.
+      </li>
+      <li>
+        <strong>Matcha Latte <span class="eticheta-nou">Nou</span></strong>
+        Matcha ceremonial japonez, lapte de migdale, miere bio.
+      </li>
+    </ul>
+  </section>
+
+  <!-- SECȚIUNEA: PROGRAM -->
+  <section class="sectiune sectiune-colorata">
+    <h2 class="sectiune-titlu">Programul Nostru</h2>
+    <div class="separator"></div>
+
+    <div class="sectiune-program">
+      <p class="titlu-program"> Orele de funcționare</p>
+
+      <!-- LISTA ORDONATĂ (ol) — cerință proiect -->
+      <ol class="lista-program">
+        <li>
+          <span class="zi">Luni</span>
+          <span class="ora">08:00 – 20:00</span>
+        </li>
+        <li>
+          <span class="zi">Marți</span>
+          <span class="ora">08:00 – 20:00</span>
+        </li>
+        <li>
+          <span class="zi">Miercuri</span>
+          <span class="ora">08:00 – 20:00</span>
+        </li>
+        <li>
+          <span class="zi">Joi</span>
+          <span class="ora">08:00 – 21:00</span>
+        </li>
+        <li>
+          <span class="zi">Vineri</span>
+          <span class="ora">08:00 – 22:00</span>
+        </li>
+        <li>
+          <span class="zi">Sâmbătă</span>
+          <span class="ora">09:00 – 22:00</span>
+        </li>
+        <li>
+          <span class="zi">Duminică</span>
+          <span class="ora">10:00 – 19:00</span>
+        </li>
+      </ol>
+
+      <!-- INLINE CSS aplicat direct pe element — cerință proiect -->
+      <p style="text-align: center; margin-top: 25px; font-size: 0.88rem; color: #A0522D; font-style: italic; font-weight: 700;">
+        ☎ Rezervări: +373 123 45 67
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">☕ BistroCafé</div>
+    <p>Str. XXXX Chișinău, Moldova</p>
+    <p>© 2026 Cafeneaua BistroCafé. Toate drepturile rezervate.</p>
+  </footer>
+
+</body>
+</html>

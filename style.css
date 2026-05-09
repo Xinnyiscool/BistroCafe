@@ -1,0 +1,1205 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;700&family=Lato:wght@300;400;700&display=swap');
+
+
+/* === VARIABILE GLOBALE === */
+:root {
+  --maro-inchis: #2C1A0E;
+  --maro-mediu: #5C3317;
+  --maro-caramel: #A0522D;
+  --bej-cald: #F5ECD7;
+  --bej-deschis: #FDF8F0;
+  --alb: #FFFFFF;
+  --gri-text: #4A3728;
+  --accent-auriu: #C8960C;
+}
+
+/* === RESET & GLOBAL === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: var(--bej-deschis);
+  color: var(--gri-text);
+  line-height: 1.7;
+}
+
+/* === NAVIGARE === */
+nav {
+  background-color: var(--maro-inchis);
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.4);
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-logo img {
+  width: 40px !important;
+  height: 40px !important;
+  object-fit: contain;
+  display: block;
+}
+.nav-logo span {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.7rem;
+  color: var(--accent-auriu);
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.nav-logo span {
+  color: var(--bej-cald);
+  font-style: italic;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+nav ul li a {
+  color: var(--bej-cald);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.3s, border-color 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.activ {
+  color: var(--accent-auriu);
+  border-bottom-color: var(--accent-auriu);
+}
+
+/* === HERO SECTION === */
+.hero {
+  background: linear-gradient(135deg, var(--maro-inchis) 0%, var(--maro-mediu) 60%, var(--maro-caramel) 100%);
+  color: var(--bej-cald);
+  text-align: center;
+  padding: 100px 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(ellipse at center, rgba(200,150,12,0.08) 0%, transparent 70%);
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.hero h1 em {
+  color: var(--accent-auriu);
+  font-style: italic;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  font-weight: 300;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  opacity: 0.9;
+  position: relative;
+}
+
+.btn-principal {
+  display: inline-block;
+  background-color: var(--accent-auriu);
+  color: var(--maro-inchis);
+  padding: 15px 40px;
+  border-radius: 2px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: background-color 0.3s, transform 0.2s;
+  position: relative;
+}
+
+.btn-principal:hover {
+  background-color: var(--bej-cald);
+  transform: translateY(-2px);
+}
+
+/* === SECȚIUNI GENERALE === */
+.sectiune {
+  padding: 80px 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.sectiune-titlu {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.4rem;
+  color: var(--maro-inchis);
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.separator {
+  width: 60px;
+  height: 3px;
+  background-color: var(--accent-auriu);
+  margin: 0 auto 50px;
+}
+
+/* === CARDURI PRODUSE === */
+.grid-produse {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  background: var(--alb);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(44,26,14,0.10);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(44,26,14,0.18);
+}
+
+.card-img {
+  width: 100%;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  background: linear-gradient(135deg, var(--bej-cald), var(--bej-deschis));
+}
+
+.card-body {
+  padding: 25px;
+}
+
+.card-body h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  color: var(--maro-inchis);
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  font-size: 0.92rem;
+  color: var(--gri-text);
+  opacity: 0.85;
+  margin-bottom: 15px;
+}
+
+.pret {
+  font-weight: 700;
+  color: var(--maro-caramel);
+  font-size: 1.1rem;
+}
+
+/* === TABEL === */
+.tabel-container {
+  overflow-x: auto;
+  margin-top: 40px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--alb);
+  box-shadow: 0 4px 20px rgba(44,26,14,0.10);
+}
+
+table thead {
+  background-color: var(--maro-inchis);
+  color: var(--bej-cald);
+}
+
+table thead th {
+  padding: 18px 20px;
+  text-align: left;
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+table tbody tr {
+  border-bottom: 1px solid var(--bej-cald);
+  transition: background-color 0.2s;
+}
+
+table tbody tr:hover {
+  background-color: var(--bej-cald);
+}
+
+table tbody td {
+  padding: 16px 20px;
+  font-size: 0.95rem;
+}
+
+table tbody tr:last-child {
+  border-bottom: none;
+}
+
+/* === LISTA SPECII CAFEA === */
+.lista-cafea {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.lista-cafea li {
+  background: var(--alb);
+  padding: 16px 20px;
+  border-left: 4px solid var(--accent-auriu);
+  font-size: 0.95rem;
+  box-shadow: 0 2px 8px rgba(44,26,14,0.07);
+}
+
+.lista-cafea li strong {
+  color: var(--maro-inchis);
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.05rem;
+}
+
+/* === PROGRAM (lista ordonata) === */
+.lista-program {
+  list-style: none;
+  counter-reset: ziua;
+  max-width: 500px;
+  margin: 30px auto 0;
+}
+
+.lista-program li {
+  counter-increment: ziua;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  border-bottom: 1px dashed #d4c5b0;
+  font-size: 0.95rem;
+}
+
+.lista-program li:last-child {
+  border-bottom: none;
+}
+
+.lista-program li span.zi {
+  font-weight: 700;
+  color: var(--maro-inchis);
+}
+
+.lista-program li span.ora {
+  color: var(--maro-caramel);
+  font-weight: 700;
+}
+
+/* === CONTACT === */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  margin-top: 40px;
+}
+
+.contact-info h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.4rem;
+  color: var(--maro-inchis);
+  margin-bottom: 20px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.contact-icon {
+  font-size: 1.4rem;
+  min-width: 30px;
+}
+
+.contact-item p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.contact-item strong {
+  color: var(--maro-inchis);
+  display: block;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.harta-placeholder {
+  background: linear-gradient(135deg, var(--maro-inchis), var(--maro-mediu));
+  border-radius: 4px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--bej-cald);
+  text-align: center;
+  gap: 15px;
+}
+
+.harta-placeholder .icon-map {
+  font-size: 3.5rem;
+}
+
+.harta-placeholder p {
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+.harta-placeholder strong {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  color: var(--accent-auriu);
+}
+
+/* === FOOTER === */
+footer {
+  background-color: var(--maro-inchis);
+  color: var(--bej-cald);
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer p {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin-top: 8px;
+}
+
+footer .footer-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  color: var(--accent-auriu);
+  margin-bottom: 10px;
+}
+
+/* === DESPRE NOI - pagina contact === */
+.despre-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.despre-text p {
+  font-size: 1rem;
+  margin-bottom: 16px;
+  line-height: 1.8;
+}
+
+.despre-img {
+  background: linear-gradient(135deg, var(--maro-caramel), var(--maro-mediu));
+  border-radius: 4px;
+  height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 6rem;
+}
+
+/* === VALORI === */
+.valori-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.valoare-card {
+  text-align: center;
+  padding: 35px 20px;
+  background: var(--alb);
+  box-shadow: 0 4px 15px rgba(44,26,14,0.08);
+}
+
+.valoare-card .icona {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.valoare-card h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  color: var(--maro-inchis);
+  margin-bottom: 10px;
+}
+
+.valoare-card p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* === BANNER INTERMEDIAR === */
+.banner-citat {
+  background: linear-gradient(135deg, var(--maro-mediu), var(--maro-inchis));
+  color: var(--bej-cald);
+  text-align: center;
+  padding: 60px 40px;
+}
+
+.banner-citat blockquote {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2rem;
+  font-style: italic;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.banner-citat cite {
+  display: block;
+  margin-top: 20px;
+  font-family: 'Lato', sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent-auriu);
+  font-style: normal;
+}
+
+/* === FOND SECTIUNE ALTERNATA === */
+.sectiune-colorata {
+  background-color: var(--bej-cald);
+}
+/* ===== EXTERN CSS - style.css ===== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap');
+
+/* === VARIABILE GLOBALE === */
+:root {
+  --maro-inchis: #2C1A0E;
+  --maro-mediu: #5C3317;
+  --maro-caramel: #A0522D;
+  --bej-cald: #F5ECD7;
+  --bej-deschis: #FDF8F0;
+  --alb: #FFFFFF;
+  --gri-text: #4A3728;
+  --accent-auriu: #C8960C;
+}
+
+/* === RESET & GLOBAL === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: var(--bej-deschis);
+  color: var(--gri-text);
+  line-height: 1.7;
+}
+
+/* === NAVIGARE === */
+nav {
+  background-color: var(--maro-inchis);
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.4);
+}
+
+.nav-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.7rem;
+  color: var(--accent-auriu);
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.nav-logo span {
+  color: var(--bej-cald);
+  font-style: italic;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+nav ul li a {
+  color: var(--bej-cald);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.3s, border-color 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.activ {
+  color: var(--accent-auriu);
+  border-bottom-color: var(--accent-auriu);
+}
+
+/* === HERO SECTION === */
+.hero {
+  background: linear-gradient(135deg, var(--maro-inchis) 0%, var(--maro-mediu) 60%, var(--maro-caramel) 100%);
+  color: var(--bej-cald);
+  text-align: center;
+  padding: 100px 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(ellipse at center, rgba(200,150,12,0.08) 0%, transparent 70%);
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.hero h1 em {
+  color: var(--accent-auriu);
+  font-style: italic;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  font-weight: 300;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  opacity: 0.9;
+  position: relative;
+}
+
+.btn-principal {
+  display: inline-block;
+  background-color: var(--accent-auriu);
+  color: var(--maro-inchis);
+  padding: 15px 40px;
+  border-radius: 2px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: background-color 0.3s, transform 0.2s;
+  position: relative;
+}
+
+.btn-principal:hover {
+  background-color: var(--bej-cald);
+  transform: translateY(-2px);
+}
+
+/* === SECȚIUNI GENERALE === */
+.sectiune {
+  padding: 80px 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.sectiune-titlu {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.4rem;
+  color: var(--maro-inchis);
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.separator {
+  width: 60px;
+  height: 3px;
+  background-color: var(--accent-auriu);
+  margin: 0 auto 50px;
+}
+
+/* === CARDURI PRODUSE === */
+.grid-produse {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  background: var(--alb);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(44,26,14,0.10);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(44,26,14,0.18);
+}
+
+.card-img {
+  width: 100%;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  background: linear-gradient(135deg, var(--bej-cald), var(--bej-deschis));
+}
+
+.card-body {
+  padding: 25px;
+}
+
+.card-body h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  color: var(--maro-inchis);
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  font-size: 0.92rem;
+  color: var(--gri-text);
+  opacity: 0.85;
+  margin-bottom: 15px;
+}
+
+.pret {
+  font-weight: 700;
+  color: var(--maro-caramel);
+  font-size: 1.1rem;
+}
+
+/* === TABEL === */
+.tabel-container {
+  overflow-x: auto;
+  margin-top: 40px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--alb);
+  box-shadow: 0 4px 20px rgba(44,26,14,0.10);
+}
+
+table thead {
+  background-color: var(--maro-inchis);
+  color: var(--bej-cald);
+}
+
+table thead th {
+  padding: 18px 20px;
+  text-align: left;
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+table tbody tr {
+  border-bottom: 1px solid var(--bej-cald);
+  transition: background-color 0.2s;
+}
+
+table tbody tr:hover {
+  background-color: var(--bej-cald);
+}
+
+table tbody td {
+  padding: 16px 20px;
+  font-size: 0.95rem;
+}
+
+table tbody tr:last-child {
+  border-bottom: none;
+}
+
+/* === LISTA SPECII CAFEA === */
+.lista-cafea {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.lista-cafea li {
+  background: var(--alb);
+  padding: 16px 20px;
+  border-left: 4px solid var(--accent-auriu);
+  font-size: 0.95rem;
+  box-shadow: 0 2px 8px rgba(44,26,14,0.07);
+}
+
+.lista-cafea li strong {
+  color: var(--maro-inchis);
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem;
+}
+
+/* === PROGRAM (lista ordonata) === */
+.lista-program {
+  list-style: none;
+  counter-reset: ziua;
+  max-width: 500px;
+  margin: 30px auto 0;
+}
+
+.lista-program li {
+  counter-increment: ziua;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  border-bottom: 1px dashed #d4c5b0;
+  font-size: 0.95rem;
+}
+
+.lista-program li:last-child {
+  border-bottom: none;
+}
+
+.lista-program li span.zi {
+  font-weight: 700;
+  color: var(--maro-inchis);
+}
+
+.lista-program li span.ora {
+  color: var(--maro-caramel);
+  font-weight: 700;
+}
+
+/* === CONTACT === */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  margin-top: 40px;
+}
+
+.contact-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  color: var(--maro-inchis);
+  margin-bottom: 20px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.contact-icon {
+  font-size: 1.4rem;
+  min-width: 30px;
+}
+
+.contact-item p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.contact-item strong {
+  color: var(--maro-inchis);
+  display: block;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.harta-placeholder {
+  background: linear-gradient(135deg, var(--maro-inchis), var(--maro-mediu));
+  border-radius: 4px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--bej-cald);
+  text-align: center;
+  gap: 15px;
+}
+
+.harta-placeholder .icon-map {
+  font-size: 3.5rem;
+}
+
+.harta-placeholder p {
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+.harta-placeholder strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  color: var(--accent-auriu);
+}
+
+/* === FOOTER === */
+footer {
+  background-color: var(--maro-inchis);
+  color: var(--bej-cald);
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer p {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin-top: 8px;
+}
+
+footer .footer-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: var(--accent-auriu);
+  margin-bottom: 10px;
+}
+
+/* === DESPRE NOI - pagina contact === */
+.despre-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.despre-text p {
+  font-size: 1rem;
+  margin-bottom: 16px;
+  line-height: 1.8;
+}
+
+.despre-img {
+  background: linear-gradient(135deg, var(--maro-caramel), var(--maro-mediu));
+  border-radius: 4px;
+  height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 6rem;
+}
+
+/* === VALORI === */
+.valori-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.valoare-card {
+  text-align: center;
+  padding: 35px 20px;
+  background: var(--alb);
+  box-shadow: 0 4px 15px rgba(44,26,14,0.08);
+}
+
+.valoare-card .icona {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.valoare-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  color: var(--maro-inchis);
+  margin-bottom: 10px;
+}
+
+.valoare-card p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* === BANNER INTERMEDIAR === */
+.banner-citat {
+  background: linear-gradient(135deg, var(--maro-mediu), var(--maro-inchis));
+  color: var(--bej-cald);
+  text-align: center;
+  padding: 60px 40px;
+}
+
+.banner-citat blockquote {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-style: italic;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.banner-citat cite {
+  display: block;
+  margin-top: 20px;
+  font-family: 'Lato', sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent-auriu);
+  font-style: normal;
+}
+
+/* === FOND SECTIUNE ALTERNATA === */
+.sectiune-colorata {
+  background-color: var(--bej-cald);
+}
+
+
+/* ================================================
+   MEDIA QUERIES — MOBILE FRIENDLY
+   Funcționează pentru ecrane până la 768px (tabletă)
+   și până la 480px (telefon)
+   ================================================ */
+
+/* === TABLETĂ (max 768px) === */
+@media (max-width: 768px) {
+
+  /* NAVIGARE — link-urile devin mai mici */
+  nav {
+    padding: 14px 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .nav-logo {
+    font-size: 1.3rem;
+  }
+
+  nav ul {
+    gap: 16px;
+  }
+
+  nav ul li a {
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+  }
+
+  /* HERO — titlu mai mic */
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero {
+    padding: 70px 25px;
+  }
+
+  /* SECȚIUNI — padding mai mic */
+  .sectiune {
+    padding: 50px 25px;
+  }
+
+  /* GRID-URI — dintr-o coloană */
+  .grid-produse {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .valori-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  /* CONTACT — stivuire verticală */
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  /* DESPRE NOI — stivuire verticală */
+  .despre-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .despre-img {
+    height: 200px;
+    font-size: 4rem;
+  }
+
+  /* ECHIPĂ — 2 coloane */
+  .echipa-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  /* LISTA CAFEA — o coloană */
+  .lista-cafea {
+    grid-template-columns: 1fr;
+  }
+
+  /* CITAT */
+  .banner-citat blockquote {
+    font-size: 1.4rem;
+  }
+
+  /* SECTIUNE PROGRAM */
+  .sectiune-program {
+    padding: 30px 20px;
+  }
+}
+
+/* === TELEFON (max 480px) === */
+@media (max-width: 480px) {
+
+  /* NAVIGARE — link-urile sub logo */
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  nav ul {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  nav ul li a {
+    font-size: 0.75rem;
+  }
+
+  /* HERO */
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero {
+    padding: 50px 16px;
+  }
+
+  .btn-principal {
+    padding: 12px 28px;
+    font-size: 0.8rem;
+  }
+
+  /* SECȚIUNI */
+  .sectiune {
+    padding: 40px 16px;
+  }
+
+  .sectiune-titlu {
+    font-size: 1.8rem;
+  }
+
+  /* GRILE — o singură coloană */
+  .grid-produse {
+    grid-template-columns: 1fr;
+  }
+
+  .valori-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .echipa-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* TABEL — scroll orizontal (deja are .tabel-container) */
+  table {
+    font-size: 0.82rem;
+  }
+
+  table thead th,
+  table tbody td {
+    padding: 10px 12px;
+  }
+
+  /* CITAT */
+  .banner-citat {
+    padding: 40px 20px;
+  }
+
+  .banner-citat blockquote {
+    font-size: 1.2rem;
+  }
+
+  /* FOOTER */
+  footer {
+    padding: 30px 16px;
+  }
+
+  /* HARTA */
+  .harta-placeholder {
+    height: 220px;
+  }
+
+  /* PROGRAM */
+  .lista-program li {
+    padding: 12px 10px;
+    font-size: 0.88rem;
+  }
+}

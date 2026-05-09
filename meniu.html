@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cafeneaua BistroCafé — Meniu</title>
+
+  <!-- CSS EXTERN -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- CSS INTERN (intern CSS — cerință proiect, specific paginii Meniu) -->
+  <style>
+    .categorie-titlu {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      color: #5C3317;
+      margin: 50px 0 20px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #F5ECD7;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .badge-vegetarian {
+      background-color: #4CAF50;
+      color: white;
+      font-size: 0.65rem;
+      padding: 3px 8px;
+      border-radius: 2px;
+      font-family: 'Lato', sans-serif;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .nota-alergeni {
+      background-color: #FFF8E7;
+      border: 1px solid #C8960C;
+      padding: 16px 24px;
+      border-radius: 4px;
+      font-size: 0.88rem;
+      color: #5C3317;
+      margin-top: 30px;
+    }
+
+    .nota-alergeni strong {
+      color: #2C1A0E;
+    }
+
+    /* Highlight pentru rândul recomandat */
+    .recomandat {
+      background-color: #FFF8E7 !important;
+      font-weight: 600;
+    }
+
+    .recomandat td:first-child::after {
+      content: ' ⭐';
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGARE -->
+  <nav>
+    <a href="BistroCafe.html" class="nav-logo"><alt=""> <span>BistroCafé</span></a>
+    <ul>
+      <li><a href="BistroCafe.html">Acasă</a></li>
+      <li><a href="meniu.html" class="activ">Meniu</a></li>
+      <li><a href="contact.html">Contact & Despre Noi</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO MIC -->
+  <section class="hero" style="padding: 60px 40px;">
+    <h1 style="font-size: 2.8rem;">Meniul <em>Nostru</em></h1>
+    <p>Preparate cu pasiune, ingrediente de calitate, rețete autentice.</p>
+  </section>
+
+  <!-- MENIU PRINCIPAL -->
+  <section class="sectiune">
+    <h2 class="sectiune-titlu">Meniu Complet</h2>
+    <div class="separator"></div>
+
+    <!-- CATEGORIE: CAFELE -->
+    <h3 class="categorie-titlu">☕ Cafele Espresso</h3>
+
+    <!-- TABEL — cerință proiect -->
+    <div class="tabel-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Preparat</th>
+            <th>Descriere</th>
+            <th>Volum</th>
+            <th>Preț</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="recomandat">
+            <td>Espresso Ethiopian</td>
+            <td>Single origin, note de citrice și iasomie</td>
+            <td>30 ml</td>
+            <td>35 MDL</td>
+          </tr>
+          <tr>
+            <td>Ristretto</td>
+            <td>Concentrat intens, extracție scurtă</td>
+            <td>20 ml</td>
+            <td>30 MDL</td>
+          </tr>
+          <tr>
+            <td>Americano</td>
+            <td>Espresso diluat cu apă fierbinte</td>
+            <td>150 ml</td>
+            <td>38 MDL</td>
+          </tr>
+          <tr class="recomandat">
+            <td>Cappuccino Clasic</td>
+            <td>Espresso + lapte + spumă 1:1:1</td>
+            <td>180 ml</td>
+            <td>45 MDL</td>
+          </tr>
+          <tr>
+            <td>Latte</td>
+            <td>Espresso cu mult lapte spumat</td>
+            <td>250 ml</td>
+            <td>48 MDL</td>
+          </tr>
+          <tr>
+            <td>Flat White</td>
+            <td>Ristretto dublu, lapte de ovăz, textură fină</td>
+            <td>160 ml</td>
+            <td>52 MDL</td>
+          </tr>
+          <tr>
+            <td>Macchiato</td>
+            <td>Espresso marcat cu spumă de lapte</td>
+            <td>40 ml</td>
+            <td>40 MDL</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- INLINE CSS aplicat direct — cerință proiect -->
+    <p style="font-size: 0.82rem; color: #A0522D; margin-top: 12px; text-align: right; font-style: italic;">
+      ⭐ = Recomandarea baristului
+    </p>
+
+    <!-- CATEGORIE: CAFELE SPECIALE -->
+    <h3 class="categorie-titlu">🌟 Băuturi Speciale</h3>
+    <div class="tabel-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Preparat</th>
+            <th>Ingrediente principale</th>
+            <th>Volum</th>
+            <th>Preț</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="recomandat">
+            <td>Latte cu Lavandă</td>
+            <td>Espresso, lapte, sirop lavandă artizanal</td>
+            <td>280 ml</td>
+            <td>58 MDL</td>
+          </tr>
+          <tr>
+            <td>Cold Brew cu Portocale</td>
+            <td>Cold brew 18h, sirop portocale, gheață</td>
+            <td>350 ml</td>
+            <td>62 MDL</td>
+          </tr>
+          <tr>
+            <td>Matcha Latte</td>
+            <td>Matcha ceremonial, lapte migdale, miere</td>
+            <td>280 ml</td>
+            <td>65 MDL</td>
+          </tr>
+          <tr>
+            <td>Dalgona Coffee</td>
+            <td>Cafea bătută, lapte rece, caramel</td>
+            <td>300 ml</td>
+            <td>60 MDL</td>
+          </tr>
+          <tr>
+            <td>Chai Latte Picant</td>
+            <td>Ceai masala, lapte, scorțișoară, ghimbir</td>
+            <td>280 ml</td>
+            <td>55 MDL</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- CATEGORIE: DESERTURI -->
+    <h3 class="categorie-titlu">🍰 Deserturile Noastre</span></h3>
+
+    <div class="grid-produse">
+      <div class="card">
+        <div class="card-img"><img src="Tiramisu.jpg" alt=""></div>
+        <div class="card-body">
+          <h3>Tiramisu</h3>
+          <p>Rețetă tradițională italiană cu espresso Ethiopian și mascarpone premium.</p>
+          <!-- INLINE CSS — cerință proiect -->
+          <span class="pret" style="color: #C8960C; font-size: 1.2rem;">75 MDL</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img src="cheesecake.jpg" alt=""></div>
+        <div class="card-body">
+          <h3>Cheesecake cu Fructe de Pădure</h3>
+          <p>Cremă de brânză cu vanilie, coulis de afine și zmeură proaspătă.</p>
+          <span class="pret" style="color: #C8960C; font-size: 1.2rem;">65 MDL</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img src="Croissant.webp" alt=""></div>
+        <div class="card-body">
+          <h3>Croissant cu Unt</h3>
+          <p>Foietaj francez, unt de calitate superioară, crocant la exterior, fraged interior.</p>
+          <span class="pret" style="color: #C8960C; font-size: 1.2rem;">35 MDL</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- NOTĂ ALERGENI -->
+    <div class="nota-alergeni">
+      <strong>⚠ Informații despre alergeni:</strong> Produsele noastre pot conține gluten, lactate, ouă, nuci și soia.
+      Dacă aveți restricții alimentare, vă rugăm să informați baristul înainte de comandă.
+      Suntem bucuroși să adaptăm preparatele — oferim lapte de ovăz, migdale și soia ca alternativă.
+    </div>
+
+    <!-- LISTA NEORDONATĂ cu informații suplimentare — cerință proiect -->
+    <h3 class="categorie-titlu">📋 De știut despre meniu</h3>
+    <ul style="list-style: disc; padding-left: 30px; line-height: 2.2; color: #4A3728;">
+      <li>Toate cafelele pot fi preparate cu lapte de origine vegetală (ovăz, migdale, soia) fără cost suplimentar</li>
+      <li>Boabele de cafea sunt prăjite săptămânal</li>
+      <li>Oferta de deserturi se schimbă zilnic în funcție de ingredientele proaspete disponibile</li>
+      <li>Comenzile „take away" beneficiază de ambalaje 100% biodegradabile</li>
+      <li>La fiecare a 10-a cafea cumpărată, oferta 11-a este gratuită (card de fidelitate)</li>
+    </ul>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo"> BistroCafé</div>
+    <p>Str. XXXX, Chișinău, Moldova</p>
+    <p>© 2026 Cafeneaua BistroCafé. Toate drepturile rezervate.</p>
+  </footer>
+
+</body>
+</html>

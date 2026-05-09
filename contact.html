@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cafeneaua BistroCafé — Contact & Despre Noi</title>
+
+  <!-- CSS EXTERN -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- CSS INTERN (intern CSS — cerință proiect, specific paginii Contact) -->
+  <style>
+    .form-contact {
+      background: #ffffff;
+      padding: 40px;
+      box-shadow: 0 4px 20px rgba(44,26,14,0.10);
+    }
+
+    .form-grup {
+      margin-bottom: 22px;
+    }
+
+    .form-grup label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #2C1A0E;
+      margin-bottom: 8px;
+    }
+
+    .form-grup input,
+    .form-grup textarea,
+    .form-grup select {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1px solid #d4c5b0;
+      background-color: #FDF8F0;
+      font-family: 'Lato', sans-serif;
+      font-size: 0.95rem;
+      color: #2C1A0E;
+      transition: border-color 0.3s;
+      border-radius: 2px;
+    }
+
+    .form-grup input:focus,
+    .form-grup textarea:focus,
+    .form-grup select:focus {
+      outline: none;
+      border-color: #C8960C;
+    }
+
+    .form-grup textarea {
+      height: 130px;
+      resize: vertical;
+    }
+
+    .btn-submit {
+      background-color: #2C1A0E;
+      color: #F5ECD7;
+      padding: 14px 35px;
+      border: none;
+      font-family: 'Lato', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: pointer;
+      width: 100%;
+      border-radius: 2px;
+      transition: background-color 0.3s;
+    }
+
+    .btn-submit:hover {
+      background-color: #A0522D;
+    }
+
+    /* Timeline echipa */
+    .echipa-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .membru-card {
+      text-align: center;
+      background: #ffffff;
+      padding: 35px 20px;
+      box-shadow: 0 4px 15px rgba(44,26,14,0.08);
+    }
+
+    .avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #A0522D, #5C3317);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      margin: 0 auto 18px;
+    }
+
+    .membru-card h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      color: #2C1A0E;
+      margin-bottom: 6px;
+    }
+
+    .membru-card .rol {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #C8960C;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .membru-card p {
+      font-size: 0.88rem;
+      opacity: 0.8;
+      line-height: 1.6;
+    }
+
+    /* Tabel premii */
+    .tabel-premii thead {
+      background-color: #A0522D;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGARE -->
+  <nav>
+    <a href="BistroCafe.html" class="nav-logo"> <span>BistroCafé</span></a>
+    <ul>
+      <li><a href="BistroCafe.html">Acasă</a></li>
+      <li><a href="meniu.html">Meniu</a></li>
+      <li><a href="contact.html" class="activ">Contact & Despre Noi</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" style="padding: 60px 40px;">
+    <h1 style="font-size: 2.8rem;">Povestea <em>BistroCafé</em></h1>
+    <p>Suntem mai mult decât o cafenea — suntem o comunitate construită în jurul pasiunii pentru cafea.</p>
+  </section>
+
+  <!-- DESPRE NOI -->
+  <section class="sectiune">
+    <h2 class="sectiune-titlu">Despre Noi</h2>
+    <div class="separator"></div>
+
+    <div class="despre-grid">
+      <div class="despre-text">
+        <!-- INLINE CSS — cerință proiect -->
+        <p style="font-size: 1.1rem; font-family: 'Cormorant Garamond', serif; color: #2C1A0E; margin-bottom: 20px; font-style: italic;">
+          „BistroCafé s-a născut dintr-un vis simplu: să aducem cafeaua de specialitate mai aproape de oameni."
+        </p>
+        <p>Fondatorii noștri,au petrecut trei ani călătorind prin Ethiopia, Colombia și Japonia pentru a înțelege adevărata artă a cafelei. La întoarcere, au deschis BistroCafé.</p>
+        <p>Astăzi, BistroCafé servește clienți zilnic, cu o echipă de profesioniști dedicați și continuă să fie locul preferat al iubitorilor de cafea autentică.</p>
+        <p>Credem că o ceașcă bună de cafea poate schimba o zi întreagă. Aceasta este misiunea noastră.</p>
+      </div>
+      <div class="despre-img">
+        ☕
+      </div>
+    </div>
+  </section>
+
+  <!-- BANNER CITAT -->
+  <div class="banner-citat">
+    <blockquote>
+      „Fiecare boabă de cafea are o poveste — noi o aducem în ceașca ta."
+    </blockquote>
+   
+  </div>
+
+ 
+
+        <!-- INLINE CSS — cerință proiect -->
+        <div style="margin-top: 25px; padding: 18px; background-color: #2C1A0E; color: #F5ECD7; border-radius: 2px; font-size: 0.9rem; line-height: 1.7;">
+          <strong style="color: #C8960C; display: block; margin-bottom: 8px;">📱 Social Media</strong>
+          Instagram: @Cafeneaua.BistroCafé<br>
+          Facebook: /CafeneauaBistroCafé<br>
+          TikTok: @Bistro.Café
+        </div>
+      </div>
+
+      <!-- HARTĂ / LOCAȚIE -->
+      <div class="harta-placeholder">
+        <div class="icon-map">📍</div>
+        <strong>Cafeneaua BistroCafé</strong>
+        <p>Str. XXXX<br>Chișinău, Moldova</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULAR DE CONTACT -->
+  <section class="sectiune">
+    <h2 class="sectiune-titlu">Trimite-ne un Mesaj</h2>
+    <div class="separator"></div>
+
+    <div style="max-width: 600px; margin: 0 auto;">
+      <div class="form-contact">
+        <div class="form-grup">
+          <label for="nume">Numele tău</label>
+          <input type="text" id="nume" placeholder="Ion Popescu" />
+        </div>
+
+        <div class="form-grup">
+          <label for="email">Adresa de email</label>
+          <input type="email" id="email" placeholder="ion@exemplu.md" />
+        </div>
+
+        <div class="form-grup">
+          <label for="subiect">Subiect</label>
+          <select id="subiect">
+            <option value="">— Alege subiectul —</option>
+            <option>Rezervare masă</option>
+            <option>Eveniment privat</option>
+            <option>Parteneriat / Colaborare</option>
+            <option>Feedback sau sugestii</option>
+            <option>Altele</option>
+          </select>
+        </div>
+
+        <div class="form-grup">
+          <label for="mesaj">Mesajul tău</label>
+          <textarea id="mesaj" placeholder="Scrie-ne orice, suntem bucuroși să te auzim..."></textarea>
+        </div>
+
+        <button type="button" class="btn-submit">✉ Trimite Mesajul</button>
+      </div>
+
+      <!-- LISTA NEORDONATĂ cu căi de contact — cerință proiect -->
+      <div style="margin-top: 35px;">
+        <h3 style="font-family: 'Cormorant Garamond', serif; color: #2C1A0E; margin-bottom: 15px; font-size: 1.2rem;">Alte modalități de contact:</h3>
+        <ul style="list-style: none; padding: 0;">
+          <li style="padding: 10px 0; border-bottom: 1px solid #e8ddd0; display: flex; gap: 12px; align-items: center;">
+            <span style="font-size: 1.2rem;">📞</span>
+            <span>Sună-ne direct: <strong style="color: #5C3317;">+373 12 345 67</strong></span>
+          </li>
+          <li style="padding: 10px 0; border-bottom: 1px solid #e8ddd0; display: flex; gap: 12px; align-items: center;">
+            <span style="font-size: 1.2rem;">💬</span>
+            <span>WhatsApp / Viber: <strong style="color: #5C3317;">+373 12 345 67</strong></span>
+          </li>
+          <li style="padding: 10px 0; border-bottom: 1px solid #e8ddd0; display: flex; gap: 12px; align-items: center;">
+            <span style="font-size: 1.2rem;">📷</span>
+            <span>Instagram DM: <strong style="color: #5C3317;">@cafeneaua.bistro</strong></span>
+          </li>
+          <li style="padding: 10px 0; display: flex; gap: 12px; align-items: center;">
+            <span style="font-size: 1.2rem;">🚶</span>
+            <span>Vizită directă: <strong style="color: #5C3317;">oricând în programul de funcționare</strong></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">☕ BistroCafé</div>
+    <p>Str. XXXX, Chișinău, Moldova</p>
+    <p>© 2026 Cafeneaua BistroCafé. Toate drepturile rezervate.</p>
+  </footer>
+
+</body>
+</html>
